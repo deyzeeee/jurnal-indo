@@ -1,0 +1,197 @@
+/* ================================================= */
+/* TEMA: GRADIENT & AIR (Layout Disesuaikan)       */
+/* ================================================= */
+
+/* --- Variabel & Pengaturan Dasar --- */
+:root {
+    --main-gradient: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    --text-dark: #212529;
+    --text-light: #6c757d;
+    --bg-light: #ffffff;
+    --border-light: #ebebeb;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f8f9fc;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.main-container {
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* --- Header / Judul Utama --- */
+.page-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.header-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    background: var(--main-gradient);
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+    color: white;
+    font-size: 36px;
+}
+
+.page-header h1 {
+    font-size: 2.5em;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+}
+
+.page-header p {
+    font-size: 1.2em;
+    color: var(--text-light);
+    margin: 0;
+}
+
+/* --- Elemen Umum & Judul Seksi --- */
+h2 {
+    text-align: center;
+    font-size: 1.8em;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.accent-line {
+    width: 60px;
+    height: 5px;
+    background: var(--main-gradient);
+    border-radius: 5px;
+    margin: 0 auto 30px auto;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-light);
+    margin-top: -20px;
+    margin-bottom: 40px;
+}
+
+/* --- Seksi Anggota Kelompok --- */
+.team-section {
+    margin-bottom: 60px;
+}
+
+.team-grid {
+    display: grid;
+    /* Membuat 4 kolom di layar besar, dan otomatis menyesuaikan di layar kecil */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.team-member {
+    background-color: var(--bg-light);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    text-align: center; /* Konten diatur ke tengah */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.member-photo {
+    width: 100%;
+    /* Membuat rasio foto menjadi kotak sempurna */
+    aspect-ratio: 1 / 1;
+    border-radius: 12px; /* Sudut tumpul, bukan lingkaran */
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.member-info h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.member-info p {
+    margin: 2px 0;
+    font-size: 0.9em;
+    color: var(--text-light);
+}
+
+.member-info p span {
+    font-weight: 500;
+    color: #555;
+}
+
+/* --- Seksi Jurnal --- */
+.journal-section {
+    margin-bottom: 60px;
+}
+
+.journal-card {
+    background-color: var(--bg-light);
+    padding: 20px; /* Padding dikurangi agar iframe lebih pas */
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    text-align: center; /* Membuat tombol download berada di tengah */
+}
+
+.journal-card iframe {
+    width: 100%;
+    height: 600px;
+    border-radius: 8px; /* Sudut tumpul untuk iframe */
+    border: 1px solid var(--border-light);
+}
+
+
+/* --- [BARU] Tombol Gradien --- */
+.btn-gradient {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--main-gradient);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1em;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-gradient:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.5);
+}
+
+/* [BARU] Styling untuk Tombol Download */
+.btn-download {
+    margin-top: 25px; /* Memberi jarak dari preview jurnal di atasnya */
+}
+
+
+/* --- Seksi Kutipan --- */
+.quote-section {
+    text-align: center;
+    padding: 20px;
+    color: var(--text-light);
+}
+
+.quote-section p {
+    font-style: italic;
+    font-size: 1.1em;
+    margin: 0 0 10px 0;
+}
+
+.quote-section span {
+    font-weight: 500;
+}
